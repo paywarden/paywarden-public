@@ -522,11 +522,9 @@ pnpm typecheck
 
 ---
 
-## Cloud version
+## Deployment and support
 
-Don't want to self-host? [PayWarden Cloud](https://paywarden.io/cloud) runs the same engine — we handle uptime, you keep your keys.
-
-Currently in private beta. [Join the waitlist →](mailto:cloud@paywarden.io)
+Self-install on merchant-controlled infrastructure, or request official deployment and 12 months of support for USD 2,000. See [deployment options and pricing](https://paywarden.io/#pricing) for the service scope and contact details.
 
 ---
 
@@ -541,5 +539,5 @@ Currently in private beta. [Join the waitlist →](mailto:cloud@paywarden.io)
 - [Documentation](https://docs.paywarden.io)
 - [GitHub](https://github.com/paywarden/paywarden-public)
 - [Webhook receiver examples](examples/webhook-receiver/)
-- [Cloud](https://paywarden.io/cloud)
+- [Deployment and pricing](https://paywarden.io/#pricing)
 
